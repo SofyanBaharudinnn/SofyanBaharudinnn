@@ -1,112 +1,56 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=180&section=header&text=SofyanBaharudin&fontSize=48&fontColor=00b4d8&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Merauke%2C%20Papua%20Selatan%20🇮🇩&descAlignY=60&descSize=16&descColor=90e0ef" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img alt="Sofyan Baharudin — Full-Stack Web Engineer" src="./assets/header-dark.svg" width="100%" />
+</picture>
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=650&lines=I'm+here+🔥+!;Laravel+%26+PHP+Developer;JavaScript+Enthusiast;From+Merauke%2C+Papua+Selatan+🌏" alt="Typing SVG" />
-</div>
+<br />
 
-<br/>
-
-<div align="center">
-
-### Hallo I'm Sofyan Baharudin The Junior Web Developer
-
-</div>
-
----
-
-### 🦅 About Me
-
-<img align="right" alt="Coding GIF" width="300" src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Developer.gif"/>
-
-&nbsp;&nbsp;🚀 Memulai perjalanan di dunia **Web Development** dengan PHP & Laravel
-
-&nbsp;&nbsp;💻 Fokus pada pengembangan aplikasi web yang fungsional dan efisien
-
-&nbsp;&nbsp;🌱 Terus belajar dan mengeksplorasi teknologi baru
-
-&nbsp;&nbsp;⚡ Suka tantangan dan problem-solving
-
-&nbsp;&nbsp;🌏 Berbasis di **Merauke, Papua Selatan, Indonesia**
-
-&nbsp;&nbsp;✨ *"I only like perfection."*
-
-<br/>
-
-#### 📬 Follow Me On
+Full-stack web engineer focused on clean backend architecture, pragmatic system design, and high-craft frontend interfaces. I build production-ready web platforms with **PHP, Laravel, modern JavaScript, and AI-integrated workflows** — from hospitality & e-commerce systems to data-driven applications — and lead freelance engineering work at **Sofyan Web Development**.
 
 <p>
-  <a href="mailto:sofyanbaharudin12@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>&nbsp;
-  <a href="https://linkedin.com/in/sofyan baharudin"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>&nbsp;
-  <a href="https://instagram.com/sofyannnnnnnnn._"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-</p>
-
-<br clear="right"/>
-
----
-
-### 🖥️ Languages & Tools I Have Placed My Hands On
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,js,html,css,vscode,mysql,git,github,bootstrap,jquery,linux,figma,postman&theme=dark&perline=7" />
-</p>
-
----
-
-
-### 💻 Tech Stack
-
-<p align="center">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-</p>
-
----
-
-### 💬 Quote
-
-<div align="center">
-
-> *"Developer yang hebat bukanlah mereka yang menghafal semua sintaks, melainkan mereka yang mampu memahami masalah, berpikir logis, dan terus mencari cara terbaik untuk menyelesaikannya."*
->
-> **— Sofyan Baharudin**
-
-</div>
-
----
-
-### 🐍 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SofyanBaharudinnn&bg_color=0d1117&color=00b4d8&line=00b4d8&point=ffffff&area=true&hide_border=true" width="95%"/>
-</p>
-
----
-
-### ☕ Support Me
-
-<p align="center">
-  <a href="https://www.buymeacoffee.com/sofyanbaharudinnn">
-    <img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" />
+  <a href="mailto:sofyanbaharudin12@gmail.com">
+    <img src="https://img.shields.io/badge/Email-sofyanbaharudin12@gmail.com-18181B?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://instagram.com/sofyannnnnnn._">
+    <img src="https://img.shields.io/badge/Instagram-@sofyannnnnnn.__-18181B?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://wa.me/6281369867725">
+    <img src="https://img.shields.io/badge/WhatsApp-Available_for_Projects-18181B?style=flat-square&logo=whatsapp&logoColor=25D366" alt="WhatsApp" />
   </a>
 </p>
 
 ---
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,50:1a1a2e,100:0d1117&height=120&section=footer&animation=fadeIn" />
-</div>
+### Engineering Focus
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SofyanBaharudinnn&color=00b4d8&style=for-the-badge&label=PROFILE+VIEWS" />
-</p>
+| Domain | Core Stack & Practices |
+| :--- | :--- |
+| **Backend & Systems** | `PHP 8` · `Laravel` · `REST APIs` · `MySQL` · `SQLite` · Multi-Role Auth & RBAC · Payment Gateways |
+| **Frontend & UI Craft** | `JavaScript` · `HTML5` · `CSS3` · `Tailwind CSS` · `Blade` · `Livewire` · `Bootstrap` |
+| **Data & AI Integration** | `Python` · Machine Learning Web Apps · Decision Support Systems · LLM & AI API Integrations |
+| **Workflow & Tooling** | `Git` · `GitHub` · `Linux` · `Postman` · `Figma` · `VS Code` |
 
-<p align="center"><b><i>"Excellent is not a skill. It's an attitude. 😤"</i></b></p>
+---
+
+### Selected Work
+
+| Project | Overview | Primary Stack |
+| :--- | :--- | :--- |
+| [**nusantara-hospitality-group**](https://github.com/SofyanBaharudinnn/nusantara-hospitality-group) | Hospitality web platform engineered with structured server-rendered views and relational data modeling. | `Laravel` `Blade` `MySQL` |
+| [**nusantara-hotel-web**](https://github.com/SofyanBaharudinnn/nusantara-hotel-web) | Web-based hotel management and booking system focused on streamlined guest and room operations. | `Python` `Web` |
+| [**heart-disease-prediction**](https://github.com/SofyanBaharudinnn/heart-disease-prediction) | Interactive cardiovascular risk prediction web app bridging machine learning inference with accessible UI. | `Python` `ML` `HTML/CSS` |
+| [**Rekomendasi_Pemilihan_Jurusan**](https://github.com/SofyanBaharudinnn/Rekomendasi_Pemilihan_Jurusan) | Decision-support web system designed to guide academic major selection through structured criteria scoring. | `Web` `DSS` |
+| [**kampung-sipias**](https://github.com/SofyanBaharudinnn/kampung-sipias) | Community and regional digital information portal built for Kampung Sipias, South Papua. | `HTML` `CSS` `JS` |
+
+---
+
+### Engineering Principles
+
+- **Clarity over cleverness** — readable, well-structured code outlives premature abstraction.
+- **Design is part of engineering** — typography, responsiveness, and edge states matter as much as business logic.
+- **Ship, measure, refine** — build pragmatic systems that solve real problems reliably in production.
+
+---
+
+<sub>Based in Merauke, South Papua, Indonesia (UTC+9) · Open to select full-stack architecture & freelance web engineering engagements.</sub>
